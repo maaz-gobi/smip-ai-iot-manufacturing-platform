@@ -1,0 +1,44 @@
+SMIP — Smart Manufacturing Intelligence Platform
+Proprietary Software License
+
+Copyright (c) 2026 Advenno · advenno.com
+
+All rights reserved.
+
+This repository is a PUBLIC SHOWCASE — a marketing and documentation surface for
+the SMIP platform. It does NOT contain source code, build artifacts, configuration,
+or any other material that would enable reproduction of the underlying software.
+
+The screenshots, documentation, and written content in this repository are
+copyrighted material of Advenno and may be viewed in this context for the purpose
+of evaluating SMIP as a potential business solution.
+
+You may NOT:
+
+  - Copy, modify, or redistribute any content from this repository for commercial
+    purposes without prior written permission from Advenno.
+  - Use the SMIP name, branding, screenshots, or content in derivative works,
+    competing products, or training datasets without prior written permission.
+  - Reverse-engineer, decompile, or attempt to recreate the SMIP platform from
+    the materials in this repository.
+
+You MAY:
+
+  - View the contents of this repository for evaluation purposes.
+  - Cite or reference this repository when describing SMIP to a third party.
+  - Contact Advenno (m.tanveer@advenno.com / maazwaseem@advenno.com) to license
+    SMIP for use in your manufacturing operation.
+
+The SMIP platform itself (the source code, the runtime, the deployment) is
+licensed separately on a per-deployment basis by Advenno. Contact us for licensing
+terms, pricing, and deployment scope.
+
+For commercial licensing, custom development, or partnership inquiries:
+
+  Muhammad Tanveer  — mtanveertahir66@gmail.com — +92 320 6688665
+  Muhammad Maaz    — mazwaseem098@gmail.com    — +92 323 7609712
+  Company          — Advenno · advenno.com
+
+THIS SOFTWARE IS PROVIDED "AS-IS" WITHOUT WARRANTY OF ANY KIND. ADVENNO DISCLAIMS
+ALL WARRANTIES, EXPRESS OR IMPLIED, INCLUDING WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT.

@@ -1,0 +1,13 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# Secrets (never push)
+.env
+.env.local
+*.pem
+*.key
+service_account.json
