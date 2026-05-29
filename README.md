@@ -1,5 +1,36 @@
 # SMIP — Smart Manufacturing Intelligence Platform
 
+<!-- recruiter-snapshot:start -->
+## Recruiter Snapshot
+
+**What this shows:** AI + IoT smart manufacturing platform concept covering MES, ERP, IIoT telemetry, inventory, dispatch, accounts, QR traceability, and AI insights.
+
+**My role / team role:** Designed the full manufacturing workflow, module map, dashboard proof, IoT protocol positioning, and public technical case study.
+
+**Public proof:** The repo includes 37 screenshots covering executive dashboard, IoT, production, inventory, sales, dispatch, accounts, tracking, and insights.
+
+**Tech and implementation areas:**
+- Industrial IoT
+- MQTT/REST/Modbus/OPC-UA concepts
+- MES/ERP workflows
+- Dashboard UI
+- AI insights
+- QR traceability
+
+**Relevant roles this project supports:**
+- Forward Deployed Engineer
+- Industrial Automation Developer
+- AI + IoT Product Engineer
+- Full-Stack Systems Developer
+
+## Source Code Access
+
+This is a public case-study repository. The production source code is private because it may contain proprietary business logic, client workflows, credentials, deployment details, or reusable internal implementation patterns. The public repo is intentionally focused on the product, screenshots, workflow, architecture, and evaluation material.
+
+For technical review, we can provide a live demo walkthrough, private repository access under NDA, a code screen-share, architecture review, or redacted implementation samples.
+<!-- recruiter-snapshot:end -->
+
+
 > **AI + IoT + ERP for any factory.** A real-time manufacturing dashboard that connects production, inventory, sales, dispatch, accounts, QR traceability, and machine telemetry into one unified operations brain — vendor-agnostic, cloud-deployable, and built to scale across industries.
 
 <p align="center">
